@@ -12,3 +12,12 @@ body{
     min-height: 100vh;
     background: rgb(112, 3, 3);
 }
+
+.container{
+    position: relative;
+    width: 400px;
+    height: 555px;
+    background: purple;
+    border-radius: 16px;
+    padding: 20px;
+}
