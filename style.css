@@ -18,13 +18,14 @@ body{
 .container{
     position: relative;
     width: 400px;
-    height: 555px;
+    height: 100px;
     background: rgba(255, 255, 255, .1);
     backdrop-filter: blur(40px);
     border: 2px solid rgba(255, 255, 255, .2);
     border-radius: 16px;
     padding: 20px;
     color: #fff;
+    transition: height .6s ease;
 }
 
 .search-box{
@@ -81,6 +82,31 @@ body{
     margin: 40px 0;
 }
 
+.weather-box,
+.weather-details,
+.not-found{
+    overflow: hidden;
+    visibility: hidden;
+}
+
+.weather-box.active,
+.weather-details.active,
+.not-found.active{
+    visibility: visible;
+}
+
+.weather-box .box,
+.not-found .box{
+    transform: translateY(-100%);
+}
+
+.weather-box.active .box,
+.not-found.active .box{
+    transform: translateY(0%);
+    transition: transform 1s ease;
+    transition-delay: .6s;
+}
+
 .weather-box img{
     width: 60%;
 }
@@ -119,6 +145,14 @@ body{
     width: 50%;
     display: flex;
     align-items: center;
+    transform: translateY(-100%);
+}
+
+.weather-details.active .humidity,
+.weather-details.active .wind{
+    transform: translateY(0%);
+    transition: transform 1s ease;
+    transition-delay: 1.2s;
 }
 
 .weather-details .humidity{
@@ -136,7 +170,7 @@ body{
     margin-right: 10px;
 }
 
-weather-details span{
+.weather-details span{
     display: block;
     font-size: 22px;
     font-weight: 500;
@@ -146,4 +180,23 @@ weather-details span{
     font-size: 14px;
     color: rgba(255, 255, 255, .5);
     font-weight: 500;
+}
+
+.not-found {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    margin-top: 110px;
+}
+
+.not-found img{
+    width: 65%;
+}
+
+.not-found p{
+    font-size: 22px;
+    font-weight: 500;
+    margin-top: 12px;
 }
