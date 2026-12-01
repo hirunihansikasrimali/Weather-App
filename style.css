@@ -10,14 +10,16 @@ body{
     justify-content: center;
     align-items: center;
     min-height: 100vh;
-    background: rgb(112, 3, 3);
+    background: url("images/background.jpg");
+    background-size: cover;
+    background-position: center;
 }
 
 .container{
     position: relative;
     width: 400px;
     height: 555px;
-    background: purple;
+    background: rgba(255, 255, 255, .1);
     border-radius: 16px;
     padding: 20px;
     color: #fff;
@@ -115,4 +117,31 @@ body{
     width: 50%;
     display: flex;
     align-items: center;
+}
+
+.weather-details .humidity{
+    padding-left: 20px;
+    justify-content: flex-start;
+}
+
+.weather-details .wind{
+    padding-right: 20px;
+    justify-content: flex-end;
+}
+
+.weather-details i{
+    font-size: 56px;
+    margin-right: 10px;
+}
+
+weather-details span{
+    display: block;
+    font-size: 22px;
+    font-weight: 500;
+}
+
+.weather-details p{
+    font-size: 14px;
+    color: rgba(255, 255, 255, .5);
+    font-weight: 500;
 }
