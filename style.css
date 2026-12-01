@@ -20,7 +20,7 @@ body{
     width: 400px;
     height: 555px;
     background: rgba(255, 255, 255, .1);
-    backdrop-filter: blur(30px);
+    backdrop-filter: blur(40px);
     border: 2px solid rgba(255, 255, 255, .2);
     border-radius: 16px;
     padding: 20px;
